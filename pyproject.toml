@@ -1,7 +1,7 @@
 [project]
 name = "f2f-manager"
 version = "0.1.0"
-description = "Add your description here"
+description = "A tool to standardize my field-to-finish setting."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
